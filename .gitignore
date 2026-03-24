@@ -29,3 +29,7 @@ package.json
 # plots are committed so viewers can see results
 # to ignore them uncomment below:
 # plots/
+branch_structure.json
+temp_auto_push.bat
+temp_interactive_push.bat
+.gitignore
